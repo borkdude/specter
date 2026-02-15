@@ -271,8 +271,6 @@
        of Specter provides huge speedup. This macro is automatically used by the
        select/transform/setval/replace-in/etc. macros."
        [& path]
-       #?(:bb `(comp-paths ~@path)
-          :default
           (let [;;this is a hack, but the composition of &env is considered stable for cljs
                   platform (if (contains? &env :locals) :cljs :clj)
                   local-syms (if (= platform :cljs)
@@ -343,7 +341,7 @@
                      dynamic?# (i/cached-path-info-dynamic? info#)]
                  (if dynamic?#
                    ~handle-params-code
-                   ~precompiled-sym)))))
+                   ~precompiled-sym))))
 
 
      (defmacro select

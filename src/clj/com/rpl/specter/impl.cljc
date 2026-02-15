@@ -15,8 +15,7 @@
             #?(:clj [clojure.pprint :as pp])
             [clojure.string :as s]
             [clojure.walk :as walk]
-            #?(:bb [clojure.walk :as riddley]
-               :clj [riddley.walk :as riddley]))
+            #?(:clj [riddley.walk :as riddley]))
 
   #?@(:bb []
       :clj [(:import [com.rpl.specter Util MutableCell])]))

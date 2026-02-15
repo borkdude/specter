@@ -1,4 +1,5 @@
-{:paths ["src/clj"]
+{:deps {riddley/riddley {:local/root "/Users/borkdude/dev/riddley"}}
+ :paths ["src/clj"]
  :tasks
  {test:clj  {:doc "Run clj tests with leiningen"
              :task (shell "lein test")}
